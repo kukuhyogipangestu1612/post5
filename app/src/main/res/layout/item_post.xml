@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:padding="8dp"
+    android:layout_marginBottom="8dp"
+    android:elevation="2dp">
+
+    <!-- Bagian atas: foto profil + nama + tombol hapus -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingBottom="6dp">
+
+        <ImageView
+            android:id="@+id/imgProfilPost"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:scaleType="centerCrop"
+            android:background="@drawable/story_border"
+            android:padding="2dp"
+            android:src="@drawable/ic_avatar" />
+
+        <TextView
+            android:id="@+id/txtNamaPost"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Nama Pengguna"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:paddingStart="8dp"
+            android:textColor="@android:color/black" />
+
+        <ImageView
+            android:id="@+id/btnHapusPost"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_menu_delete"
+            android:tint="@android:color/holo_red_dark"  />
+    </LinearLayout>
+
+    <!-- Gambar postingan -->
+    <ImageView
+        android:id="@+id/imgPost"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:scaleType="centerCrop"
+        android:background="@android:color/darker_gray" />
+
+    <!-- Caption / keterangan -->
+    <TextView
+        android:id="@+id/txtCaptionPost"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ini contoh caption dari postingan."
+        android:textColor="@android:color/black"
+        android:paddingTop="6dp"
+        android:textSize="13sp" />
+
+</LinearLayout>

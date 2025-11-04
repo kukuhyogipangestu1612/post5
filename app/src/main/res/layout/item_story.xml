@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="6dp">
+
+    <!-- Gambar profil story (bulat) -->
+    <ImageView
+        android:id="@+id/imgStory"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginBottom="4dp"
+        android:scaleType="centerCrop"
+        android:background="@drawable/story_border"
+        android:padding="3dp"
+        android:src="@drawable/ic_avatar" />
+
+    <!-- Nama pengguna story -->
+    <TextView
+        android:id="@+id/txtNamaStory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nama"
+        android:textSize="12sp"
+        android:textColor="@android:color/black"
+        android:gravity="center" />
+
+</LinearLayout>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF7FF"
+    tools:context=".MainActivity">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="22dp"
+        android:layout_marginBottom="4dp"
+        android:background="#D9D9D9" />
+
+    <!-- 🔹 Story bar -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvStory"
+        android:layout_width="match_parent"
+        android:layout_height="104dp"
+        android:clipToPadding="false"
+        android:overScrollMode="never"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp" />
+
+    <!-- 🔹 Garis pembatas -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="7dp"
+        android:layout_marginBottom="4dp"
+        android:background="#DDDDDD" />
+
+    <!-- 🔹 Daftar postingan -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvPost"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:clipToPadding="false"
+        android:overScrollMode="never" />
+
+    <!-- 🔹 Tombol tambah postingan -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:gravity="center">
+
+        <ImageButton
+            android:id="@+id/btnAdd"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_add"
+            android:tint="@android:color/white"
+            android:backgroundTint="#1E88E5" />
+
+    </FrameLayout>
+
+</LinearLayout>
